@@ -4,18 +4,20 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "aakeeb", email = "abubakarakeeb07031@gmail.com" }
+    { name = "Olugbade01", email = "abubakrakeeb07031@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "numpy>=2.5.5",
+    "jupyter>=1.1.1",
+    "openpyxl>=3.1.5",
     "pandas>=3.1.1",
     "requests>=2.34.2",
+    "tabulate>=0.10.0",
 ]
 
 [project.scripts]
 day-25 = "day_25:main"
 
 [build-system]
-requires = ["uv_build>=0.12.21,<0.13.0"]
+requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
