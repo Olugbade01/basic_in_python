@@ -1,0 +1,17 @@
+{% extends 'layout.html' %} {% block content %}
+
+<div class="container">
+    <h1>Welcome to {{name}} </h1>
+    <p>
+        Today is day 26th of learning Python from the repo 30 days of python on github 
+        We need one of the following technologies to build a webpage to perform either of the pas lessons we've gone through for the past few months
+    </p>
+        <ul class="tech-list">
+
+        {% for tech in techs %}
+        <li> {{tech}} </li>
+        {% endfor %}
+    </ul>
+
+</div>
+{% endblock %}
